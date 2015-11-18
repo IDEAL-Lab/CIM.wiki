@@ -1,6 +1,6 @@
 * Introduction
 * Experiment Setting
-  + Running Environment (in paper)
+  + Running Environment (used in paper)
   + Dataset
 * How To Use
   1. Preprocess Data
