@@ -1,3 +1,6 @@
+Introduction
+==============
+
 Wiki page for paper:
 
 **"Continuous Influence Maximization: What Discounts Should We Offer to Social Network Users?"**
