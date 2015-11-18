@@ -1,1 +1,1 @@
-© Intelligent Data Engineering and Analytics Lab (IDEAL), Simon Fraser University, All Rights Reserved. 
+© Intelligent Data Engineering and Analytics Lab (IDEAL) at Simon Fraser University, All Rights Reserved. 
