@@ -3,7 +3,7 @@ Introduction
 
 Wiki page for paper:
 
-**"Continuous Influence Maximization: What Discounts Should We Offer to Social Network Users?"**
+Yu Yang, Xiangbo Mao, Jian Pei, Xiaofei He, **"Continuous Influence Maximization: What Discounts Should We Offer to Social Network Users?"**, appearing in SIGMOD 2016.
 
-Y. Yang, X. Mao, J. Pei, X. He. (SIGMOD 2016)
+
 
