@@ -23,5 +23,5 @@
 ## Run Framework
 1. Use the examples in **ConfigFilesExamples** to write a config file. 
    
-   The config files we used in our paper can be download from [HERE](http://www.sfu.ca/~yya119/Data/CIMData.zip).
+   The config files we used in our paper can be download [HERE](http://www.sfu.ca/~yya119/Data/CIMData.zip).
 2. Execute the compiled executable file (e.g., .exe) to read the config file to run the experiment.
