@@ -13,12 +13,13 @@
     ```python
     def graph_reform(infile, outfile, head_skip)
     ```
-2. Discounts assignment
+2. Seed probability functions assignment
 
     `func_rand_assign.py`: assign discounts to users with configurable probability.
     ```python
     def func_rand_assign(outfile, numnodes)
     ```
+    The assignments of seed probability functions used in our experiments can be found [HERE](http://www.sfu.ca/~yya119/Data/CIMData.zip)
 
 ## Run Framework
 1. Use the examples in **ConfigFilesExamples** to write a config file. 
