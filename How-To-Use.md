@@ -19,7 +19,7 @@
     ```python
     def func_rand_assign(outfile, numnodes)
     ```
-    The assignments of seed probability functions used in our experiments can be found [HERE](http://www.sfu.ca/~yya119/Data/CIMData.zip)
+    The assignments of seed probability functions used in our experiments can be found [HERE](http://www.sfu.ca/~yya119/Data/CIMData.zip).
 
 ## Run Framework
 1. Use the examples in **ConfigFilesExamples** to write a config file. 
