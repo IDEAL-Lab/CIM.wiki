@@ -12,7 +12,7 @@ The current framework is implemented in C# (data processing part is in Python, p
 
 ## Datasets
 In the paper, we used four real network data sets that are publicly available in [SNAP](http://snap.stanford.edu/
-data/index.html). We processed the data sets and they can be found at [here]( https://www.dropbox.com/sh/9rxtvcf8ilkoued/AABBo2R_nRorJLlvFygycRsia?dl=0)
+data/index.html). We processed the data sets and they can be found at [here]( https://www.dropbox.com/sh/9rxtvcf8ilkoued/AABBo2R_nRorJLlvFygycRsia?dl=0).
 
 | Network        | n         | m          | Average Degree | mH    |
 |----------------|-----------|------------|----------------|-------|
