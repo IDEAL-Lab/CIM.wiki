@@ -30,13 +30,13 @@
 ## Explanation of Result Files Generated
 1. Only AllResults.txt and curve_c(50).txt are used for plotting.
 
-2. AllResults.txt:
+2. AllResults.txt:  
 The first line "Hyper-graph time:	1396278" means building the hyper graph takes 1396278ms.
 
-B=10
-IM:	45023.54	6252.5048907138	1403641.2	0.611411976377969
-UC:	46404.13	8963.0942677794	1571590.8
-CD:	49944.56	7517.24278751192	1585022.4
+B=10  
+IM:	45023.54	6252.5048907138	1403641.2	0.611411976377969  
+UC:	46404.13	8963.0942677794	1571590.8  
+CD:	49944.56	7517.24278751192	1585022.4  
 
 The above lists results of each algorithm when the budget B=10. For each line, the first number and the second number are influence spread and standard deviation of influence spread estimated by Monte Carlo simulations. The third number is the time costed by the algorithm (in ms). For IM, the fourth number is the approximation lower bound.
 
