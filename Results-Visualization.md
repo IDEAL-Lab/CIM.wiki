@@ -37,18 +37,19 @@ Basically,
 ## Data for Figures and Tables
 
 1. Figure 3: Influence Spread  
-   Data can be found in AllResults.txt
+   Data can be found in AllResults.txt.
 
 2. Figure 4: Approximation Lower Bound  
-   Data can be found in AllResults.txt
+   Data can be found in AllResults.txt.
 
 3. Figure 5: Influence Spread w.r.t. unified discount c  
-   Data can be found in curve_c(50).txt
+   Data can be found in curve_c(50).txt.
 
 4. Table 3: Effect of the parameter search step in calculating the best unified discount c.    
-   
+   For generating data in this table, we need to run the program twice on each dataset by setting the parameter #DStep 0.01 and 0.05 respectively in the config file. Then the data in the column "1% Search Step" and "5% Search Step" can be found in AllResults.txt (influence spread of UC)
+
 5. Figure 6: Running time  
-   Data can be found in AllResults.txt
+   Data can be found in AllResults.txt.
 
 6. Table 4: Sensitivity to user purchase probability curves.    
    
