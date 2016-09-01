@@ -5,3 +5,4 @@
 * [How To Use](https://github.com/IDEAL-Lab/CIM/wiki/How-To-Use)
   1. [Preprocess Data](https://github.com/IDEAL-Lab/CIM/wiki/How-To-Use#preprocess-data)
   2. [Run Framework](https://github.com/IDEAL-Lab/CIM/wiki/How-To-Use#run-framework)
+* [Results Visualization](https://github.com/IDEAL-Lab/CIM/wiki/Results-Visualization)
