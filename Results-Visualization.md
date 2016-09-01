@@ -52,4 +52,4 @@ Basically,
    Data can be found in AllResults.txt.
 
 6. Table 4: Sensitivity to user purchase probability curves.    
-   
+   For generating data in this table, we need to run the program three times on each dataset by using 3 different func_assign file (parameter #function assign in the config file). The func_assign files we used in the paper can be found in [here](https://www.dropbox.com/sh/9rxtvcf8ilkoued/AABBo2R_nRorJLlvFygycRsia?dl=0).
