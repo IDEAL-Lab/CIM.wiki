@@ -25,4 +25,4 @@
 1. Use the examples in **ConfigFilesExamples** to write a config file. 
    
    The config files we used in our paper can be download [HERE](https://github.com/IDEAL-Lab/CIM/tree/master/ConfigFilesExamples).
-2. Execute the compiled executable file (e.g., .exe) to read the config file to run the experiment.
+2. Execute the compiled executable file (e.g., .exe) to read the config file ([examples](https://www.dropbox.com/sh/9rxtvcf8ilkoued/AABBo2R_nRorJLlvFygycRsia?dl=0)) to run the experiment.
