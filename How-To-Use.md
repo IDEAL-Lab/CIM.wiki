@@ -40,9 +40,9 @@
 
    The above lists results of each algorithm when the budget B=10. For each line, the first number and the second number are influence spread and standard deviation of influence spread estimated by Monte Carlo simulations. The third number is the time costed by the algorithm (in ms). For IM, the fourth number is the approximation lower bound.
 
-3. B=10.txt:
+3. B=10.txt:  
 "IM	1403641.2	10" means running the influence maximization algorithm takes 1403641.2ms and the algorithm returns 10 users that we should assign non-zero discounts to.
 Then the follwing 10 lines are like "25084	1	1", which means we should assign 100% (the second number) to user 25084 and the probability user 25084 becomes a seed is 1(the third number).
 
-4. curve_c(50).txt:
+4. curve_c(50).txt:  
 "0.05	55516.4029581446" means when the unified discount is 0.05, the best influence spread returned by the Unified Discount algorithm is 55516.4029581446.
