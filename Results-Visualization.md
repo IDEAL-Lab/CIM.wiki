@@ -16,5 +16,15 @@ Basically,
 
 ## Data for Figures and Tables
 
+1. Figure 3: Influence Spread
 
+2. Figure 4: Approximation Lower Bound
+
+3. Figure 5: Influence Spread w.r.t. unified discount c
+
+4. Table 3: Effect of the parameter search step in calculating the best unified discount c.
+
+5. Figure 6: Running time
+
+6. Table 4: Sensitivity to user purchase probability curves.
 
